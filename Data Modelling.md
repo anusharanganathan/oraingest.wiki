@@ -1,4 +1,4 @@
-# Data Modelling using Prov-O
+## using Prov-O
 
 We primarily use the Prov data model to model our rdf metadata
 
