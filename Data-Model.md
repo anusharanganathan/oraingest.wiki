@@ -10,4 +10,4 @@ Prov documentation links
 
 [object model in Fedora](https://github.com/anusharanganathan/oraingest/blob/addingTypes/doc/FedoraObjectModel.png)
 
-[RDF data model for descriptive metadata](https://github.com/anusharanganathan/oraingest/wiki/RDF-Model]
+[RDF data model for descriptive metadata](https://github.com/anusharanganathan/oraingest/wiki/RDF-Model)
