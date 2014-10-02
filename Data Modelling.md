@@ -8,6 +8,6 @@ Prov documentation links
   * [PROV data model](http://www.w3.org/TR/2013/REC-prov-dm-20130430/)
   * [Prov ontology](http://www.w3.org/TR/prov-o/)
 
-[object model in Fedora](https://github.com/anusharanganathan/oraingest/blob/addingTypes/doc/FedoraObjectModel.png)
+[Object model in Fedora](https://github.com/anusharanganathan/oraingest/blob/addingTypes/doc/FedoraObjectModel.png)
 
 [RDF data model for descriptive metadata](https://github.com/anusharanganathan/oraingest/wiki/RDF-Model)
