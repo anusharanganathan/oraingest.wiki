@@ -9,4 +9,5 @@
 * **Escalated** Record to be checked by a senior staff for issues raised during the review process
 * **Referred** More information or clarification needed before it can be approved. The record is awaiting action from the user.
 * **Rejected** For whatever special reason this submission has been rejected
+* **Migration error** The record has not been migrated due to an error
 * **Completed** Record has been migrated and indexed and available for public use
