@@ -27,9 +27,9 @@ This is going to be saved in rels-ext. The model of the object and will not appe
 
 **_Controlled list_**    
   There are about 25 item types in use, which have been described in the camelot vocabulary    
-[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subtype.nt) | 
-[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subtype.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subtype.png)
+[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.nt) | 
+[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.xml) | 
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.png)
 
 ***
 
@@ -92,9 +92,9 @@ If the abstract is to be embargoed, it will be uploaded as a file and placed und
 <info:fedora/sufia:2z10wt94t#subject1> <http://www.loc.gov/mads/rdf/v1#hasExactExternalAuthority> "http://id.worldcat.org/fast/01896555" .
 <info:fedora/sufia:2z10wt94t#subject1> <http://www.loc.gov/mads/rdf/v1#isMemberOfMADSScheme> "FAST" .
 ```   
-[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.nt) | 
-[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.png)   
+[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.nt) | 
+[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.xml) | 
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.png)   
 
 **_Controlled list_**   
 FAST subject headings   
@@ -137,9 +137,9 @@ FAST subject headings
 <info:fedora/sufia:2z10wt94t#language> <http://www.loc.gov/mads/rdf/v1#hasExactExternalAuthority> "http://id.loc.gov/vocabulary/iso639-2/eng" .
 <info:fedora/sufia:2z10wt94t#language> <http://www.loc.gov/mads/rdf/v1#isMemberOfMADSScheme> "iso639-2" .
 ```
-[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/language.nt) | 
-[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/language.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/language.png)
+[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.nt) | 
+[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.xml) | 
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.png)
 
 **_Controlled list_**   
  ISO 639-2   
@@ -192,9 +192,9 @@ FAST subject headings
 <info:fedora/sufia:2z10wt94t#affiliation1> <http://www.w3.org/2006/vcard/ns#n> "BDLSS" .
 <info:fedora/sufia:2z10wt94t#affiliation1> <http://www.w3.org/2002/07/owl#sameAs> "http://affiliation/1" .
 ```
-[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/creation.nt) | 
-[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/creation.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/creation.png)
+[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.nt) | 
+[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.xml) | 
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.png)
 
 ***
 
@@ -255,6 +255,6 @@ FAST subject headings
 <info:fedora/sufia:2z10wt94t#rights> <http://www.w3.org/1999/02/22-rdf-syntax-ns#value> "statement required to be displayed by the publisher " .
 <info:fedora/sufia:2z10wt94t#rights> <http://purl.org/dc/terms/type> <http://purl.org/dc/terms/RightsStatement> .
 ```
-[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rights.nt) | 
-[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rights.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rights.png)
+[nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.nt) | 
+[xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.xml) | 
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.png)
