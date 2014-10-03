@@ -94,7 +94,8 @@ If the abstract is to be embargoed, it will be uploaded as a file and placed und
 ```   
 [nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.nt) | 
 [xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.png)
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/subject.png)   
+
 **_Controlled list_**   
 FAST subject headings   
 
