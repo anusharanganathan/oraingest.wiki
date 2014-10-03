@@ -29,7 +29,8 @@ This is going to be saved in rels-ext. The model of the object and will not appe
   There are about 25 item types in use, which have been described in the camelot vocabulary    
 [nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.nt) | 
 [xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.png)
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.png)    
+![rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subtype.png)
 
 ***
 
@@ -95,6 +96,7 @@ If the abstract is to be embargoed, it will be uploaded as a file and placed und
 [nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.nt) | 
 [xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.xml) | 
 [rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.png)   
+![rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/subject.png)   
 
 **_Controlled list_**   
 FAST subject headings   
@@ -139,7 +141,8 @@ FAST subject headings
 ```
 [nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.nt) | 
 [xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.png)
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.png)    
+![rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/language.png)
 
 **_Controlled list_**   
  ISO 639-2   
@@ -194,7 +197,8 @@ FAST subject headings
 ```
 [nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.nt) | 
 [xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.png)
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.png)    
+![rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/creation.png)
 
 ***
 
@@ -257,4 +261,5 @@ FAST subject headings
 ```
 [nt file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.nt) | 
 [xml file](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.xml) | 
-[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.png)
+[rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.png)    
+![rdf graph](https://raw.githubusercontent.com/anusharanganathan/oraingest/addingTypes/doc/rdfModel/rights.png)
