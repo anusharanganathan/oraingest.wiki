@@ -8,7 +8,7 @@
 ```
 
 **_Comment_**    
-This is going to be saved in rels-ext as the model of the object and will not appear in the descriptive metadata
+This is going to be saved in rels-ext. The model of the object and will not appear in the descriptive metadata datastream.
 
 ***
 
