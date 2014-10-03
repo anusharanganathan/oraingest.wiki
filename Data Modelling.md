@@ -10,4 +10,7 @@ Prov documentation links
 
 [Object model in Fedora](https://github.com/anusharanganathan/oraingest/blob/addingTypes/doc/FedoraObjectModel.png)
 
-[RDF data model for descriptive metadata](https://github.com/anusharanganathan/oraingest/wiki/RDF-Model)
+## RDF data model
+> [RDF data model for descriptive metadata](https://github.com/anusharanganathan/oraingest/wiki/RDF-Model)
+
+> [RDF data model for workflow metadata](https://github.com/anusharanganathan/oraingest/wiki/RDF-Model-for-wokflow-metadata)
